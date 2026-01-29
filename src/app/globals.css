@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sand text-midnight antialiased;
+}
+
+.section-padding {
+  @apply px-6 py-16 sm:px-10 lg:px-16;
+}
+
+.section-title {
+  @apply text-3xl font-semibold text-midnight sm:text-4xl;
+}
+
+.section-subtitle {
+  @apply mt-3 max-w-3xl text-base text-steel sm:text-lg;
+}
+
+.card {
+  @apply rounded-2xl bg-white p-6 shadow-card transition duration-300 ease-out hover:-translate-y-1 hover:shadow-xl;
+}
+
+.gradient-border {
+  background: linear-gradient(120deg, rgba(91, 192, 190, 0.22), rgba(58, 80, 107, 0.15));
+}
